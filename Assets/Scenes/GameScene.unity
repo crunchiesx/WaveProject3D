@@ -313,7 +313,7 @@ GameObject:
   - component: {fileID: 44200246}
   - component: {fileID: 44200245}
   - component: {fileID: 44200244}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: RedTarget_004
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -769,7 +769,7 @@ GameObject:
   - component: {fileID: 228313495}
   - component: {fileID: 228313494}
   - component: {fileID: 228313493}
-  m_Layer: 9
+  m_Layer: 6
   m_Name: Stairs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2323,7 +2323,7 @@ GameObject:
   - component: {fileID: 232142394}
   - component: {fileID: 232142393}
   - component: {fileID: 232142398}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: RedTarget
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3898,7 +3898,7 @@ GameObject:
   - component: {fileID: 578509064}
   - component: {fileID: 578509063}
   - component: {fileID: 578509062}
-  m_Layer: 9
+  m_Layer: 6
   m_Name: Stairs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5479,7 +5479,7 @@ GameObject:
   - component: {fileID: 845105096}
   - component: {fileID: 845105095}
   - component: {fileID: 845105094}
-  m_Layer: 9
+  m_Layer: 6
   m_Name: Slope
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7212,7 +7212,7 @@ GameObject:
   - component: {fileID: 1218314786}
   - component: {fileID: 1218314785}
   - component: {fileID: 1218314784}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: RedTarget_001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7899,7 +7899,7 @@ GameObject:
   - component: {fileID: 1257518388}
   - component: {fileID: 1257518387}
   - component: {fileID: 1257518386}
-  m_Layer: 9
+  m_Layer: 6
   m_Name: Stairs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10187,7 +10187,7 @@ GameObject:
   - component: {fileID: 1343022202}
   - component: {fileID: 1343022201}
   - component: {fileID: 1343022200}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: RedTarget_002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11719,7 +11719,7 @@ GameObject:
   - component: {fileID: 1925651750}
   - component: {fileID: 1925651749}
   - component: {fileID: 1925651748}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: RedTarget_003
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12206,7 +12206,7 @@ GameObject:
   - component: {fileID: 1940967650}
   - component: {fileID: 1940967649}
   - component: {fileID: 1940967648}
-  m_Layer: 9
+  m_Layer: 6
   m_Name: Stairs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
